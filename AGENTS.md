@@ -53,7 +53,7 @@ Linting:
 make lint                     # Runs all linters
 make ec/lint                  # Editorconfig check
 make hcl/lint                 # HCL syntax
-make terraform/lint           # Terraform files in roots/
+make terraform/lint           # Terraform files
 make json/lint                # JSON files
 make yaml/lint                # YAML files
 ```

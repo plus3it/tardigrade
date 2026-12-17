@@ -80,7 +80,7 @@ Add other scope-level variables as needed (e.g., `subnet_cidrs`, `vpc_id`).
 
 ### 2. terragrunt.hcl
 
-Each unit template includes a `terragrunt.hcl` that:
+Each unit template includes a `terragrunt.hcl` that has:
 
 ```hcl
 # Include all settings from the root terragrunt config
