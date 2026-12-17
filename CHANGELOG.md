@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 **Commit Delta**: [Change from 0.1.0 release](https://github.com/plus3it/tardigrade/compare/0.1.0...0.2.0)
 
-**Released**: 2026.10.28
+**Released**: 2026.12.17
 
 **Summary**:
 
